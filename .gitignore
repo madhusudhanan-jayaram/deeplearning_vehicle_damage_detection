@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+env/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files
+*.h5
+*.pth
+*.pt
+*.onnx
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Data
+src/dl/dataset/training/
+src/dl/dataset/validation/
+
+# FastAPI/Streamlit/HTML temp
+*.db
+
+# Ignore temp prediction files
+src/api/temp_*

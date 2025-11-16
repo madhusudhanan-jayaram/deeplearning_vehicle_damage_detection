@@ -1,0 +1,64 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(120deg, #f8fafc 0%, #e0e7ef 100%);
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(60, 72, 88, 0.15);
+    padding: 40px 32px 32px 32px;
+}
+h1 {
+    text-align: center;
+    color: #2b3a55;
+    margin-bottom: 24px;
+}
+.upload-section {
+    margin-bottom: 24px;
+}
+.file-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    background: #f1f5f9;
+    margin-bottom: 16px;
+}
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2b3a55;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.submit-btn:hover {
+    background: #1e293b;
+}
+.result-section {
+    margin-top: 32px;
+    text-align: center;
+}
+.result-section img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(60, 72, 88, 0.10);
+}
+.result-label {
+    font-size: 1.2em;
+    color: #1e293b;
+    font-weight: 700;
+}
+.error {
+    color: #e53935;
+    font-weight: 700;
+}
